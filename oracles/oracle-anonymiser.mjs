@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // oracle-anonymiser — Domaine « Anonymisation d'un extrait de production destiné à une base de
 // développement ou de qualification : individualisation, corrélation, inférence » (déterministe).
-// TF-2011, 29/10/2026, décision D-91 (a) du porteur.
+// TF-2011, 29/10/2026, décision D-91 (a) du porteur. Règle jouée : R-65 du pilot (REGLES-PROJET.md §AT,
+// point 3 : « le contrôle juge l'extrait masqué, pas la déclaration de masquage »).
 //
 // LE FAIT MESURÉ. Étude du pilot du 29/10/2026 : aucune forge ne masquait une base, et deux
 // produits avaient écrit leur propre outil, dont l'un PSEUDONYMISE sous clé secrète. Or « pseudonymisation
